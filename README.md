@@ -223,4 +223,4 @@ The milestones above are designed to answer that honestly. The answer may be no.
 
 ---
 
-**Status:** Proposal (no benchmarks) | **Code:** Forthcoming (M0 datapath model first) | **Author:** @ericrenone
+ **Author:** @ericrenone
